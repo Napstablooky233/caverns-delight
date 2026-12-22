@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "B": {
+      "item": "cavernsdelight:sliced_glow_berries"
+    }
+  },
+  "pattern": [
+    "NNN",
+    " B "
+  ],
+  "result": {
+    "item": "cavernsdelight:tin_can_stack"
+  }
+}

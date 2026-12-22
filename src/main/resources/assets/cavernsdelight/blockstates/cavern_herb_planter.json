@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "cavernsdelight:block/cavern_herb_planter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "cavernsdelight:block/cavern_herb_planter"
+    },
+    "facing=south": {
+      "model": "cavernsdelight:block/cavern_herb_planter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsdelight:block/cavern_herb_planter",
+      "y": 270
+    }
+  }
+}

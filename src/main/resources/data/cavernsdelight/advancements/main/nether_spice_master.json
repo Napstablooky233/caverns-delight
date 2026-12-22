@@ -1,0 +1,61 @@
+{
+  "parent": "cavernsdelight:main/root",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.nether_spice_master.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.nether_spice_master.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crimson_fungus_hotpot": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:crimson_fungus_hotpot"
+          ]
+        }
+      }
+    },
+    "warped_vine_noodles": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:warped_vine_noodles"
+          ]
+        }
+      }
+    },
+    "weeping_berry_compote": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:weeping_berry_compote"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crimson_fungus_hotpot"
+    ],
+    [
+      "warped_vine_noodles"
+    ],
+    [
+      "weeping_berry_compote"
+    ]
+  ]
+}

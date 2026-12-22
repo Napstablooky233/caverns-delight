@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "G": {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "E": {
+      "tag": "forge:eggs"
+    }
+  },
+  "pattern": [
+    " G ",
+    "SES",
+    " C "
+  ],
+  "result": {
+    "item": "cavernsdelight:glow_berry_tart"
+  }
+}

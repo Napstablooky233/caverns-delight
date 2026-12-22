@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "cavernsdelight:amber_mushroom_soup"
+  }
+}

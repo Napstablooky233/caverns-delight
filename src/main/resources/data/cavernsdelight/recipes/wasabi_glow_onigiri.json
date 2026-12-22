@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:cooked_rice"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "result": {
+    "item": "cavernsdelight:wasabi_glow_onigiri",
+    "count": 2
+  }
+}

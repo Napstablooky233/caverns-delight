@@ -1,0 +1,155 @@
+{
+  "parent": "cavernsdelight:main/deep_dark_gourmet",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:cavern_chef_emblem"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.master_cavern_chef.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.master_cavern_chef.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dripstone_stew": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:dripstone_stew"
+          ]
+        }
+      }
+    },
+    "lush_moss_salad": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:lush_moss_salad"
+          ]
+        }
+      }
+    },
+    "echo_fondue": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:echo_fondue"
+          ]
+        }
+      }
+    },
+    "cavern_ramen": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:cavern_ramen"
+          ]
+        }
+      }
+    },
+    "deep_dark_risotto": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:deep_dark_risotto"
+          ]
+        }
+      }
+    },
+    "glow_squid_calamari": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:glow_squid_calamari"
+          ]
+        }
+      }
+    },
+    "dripstone_roast": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:dripstone_roast"
+          ]
+        }
+      }
+    },
+    "azalea_rice_bowl": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:azalea_rice_bowl"
+          ]
+        }
+      }
+    },
+    "echo_chowder": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:echo_chowder"
+          ]
+        }
+      }
+    },
+    "sculk_pudding": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:sculk_pudding"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dripstone_stew"
+    ],
+    [
+      "lush_moss_salad"
+    ],
+    [
+      "echo_fondue"
+    ],
+    [
+      "cavern_ramen"
+    ],
+    [
+      "deep_dark_risotto"
+    ],
+    [
+      "glow_squid_calamari"
+    ],
+    [
+      "dripstone_roast"
+    ],
+    [
+      "azalea_rice_bowl"
+    ],
+    [
+      "echo_chowder"
+    ],
+    [
+      "sculk_pudding"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

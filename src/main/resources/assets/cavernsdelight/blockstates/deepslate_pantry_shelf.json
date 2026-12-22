@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "cavernsdelight:block/deepslate_pantry_shelf",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "cavernsdelight:block/deepslate_pantry_shelf"
+    },
+    "facing=south": {
+      "model": "cavernsdelight:block/deepslate_pantry_shelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsdelight:block/deepslate_pantry_shelf",
+      "y": 270
+    }
+  }
+}

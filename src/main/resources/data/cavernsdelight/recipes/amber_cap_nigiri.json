@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "item": "cavernsdelight:amber_cap_nigiri",
+    "count": 2
+  }
+}

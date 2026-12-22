@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "cavernsdelight:block/deepslate_pantry_shelf_front",
+    "side": "cavernsdelight:block/deepslate_pantry_shelf_side",
+    "top": "cavernsdelight:block/deepslate_pantry_shelf_top"
+  }
+}

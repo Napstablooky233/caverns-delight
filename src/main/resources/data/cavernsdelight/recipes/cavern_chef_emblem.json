@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "geg",
+    "bAb",
+    "geg"
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:gold_ingot"
+    },
+    "e": {
+      "item": "minecraft:echo_shard"
+    },
+    "b": {
+      "item": "minecraft:glow_berries"
+    },
+    "A": {
+      "item": "cavernsdelight:echo_knife"
+    }
+  },
+  "result": {
+    "item": "cavernsdelight:cavern_chef_emblem"
+  }
+}

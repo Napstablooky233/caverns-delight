@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "cavernsdelight:blocks/amber_cap_mushroom",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cavernsdelight:amber_cap_mushroom"
+        }
+      ]
+    }
+  ]
+}

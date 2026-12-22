@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cavernsdelight:block/tin_can_stack",
+    "cans": "cavernsdelight:block/tin_can_stack"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 5],
+      "to": [8, 5, 11],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "up": { "uv": [4, 4, 12, 12], "texture": "#cans" },
+        "down": { "uv": [4, 4, 12, 12], "texture": "#cans" }
+      }
+    },
+    {
+      "from": [8, 0, 5],
+      "to": [14, 5, 11],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "up": { "uv": [4, 4, 12, 12], "texture": "#cans" },
+        "down": { "uv": [4, 4, 12, 12], "texture": "#cans" }
+      }
+    },
+    {
+      "from": [5, 5, 5.5],
+      "to": [11, 10, 11.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#cans" },
+        "up": { "uv": [4, 4, 12, 12], "texture": "#cans" },
+        "down": { "uv": [4, 4, 12, 12], "texture": "#cans" }
+      }
+    }
+  ]
+}

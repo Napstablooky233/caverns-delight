@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cavernsdelight:item/blazing_pepper_jerky"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cavernsdelight:block/miners_hotpot_side",
+    "pot_side": "cavernsdelight:block/miners_hotpot_side",
+    "empty": "cavernsdelight:block/miners_hotpot_empty",
+    "top": "cavernsdelight:block/miners_hotpot_top",
+    "wood": "minecraft:block/spruce_planks",
+    "wood_dark": "minecraft:block/dark_oak_planks",
+    "stone": "minecraft:block/stone"
+  },
+  "elements": [
+    {
+      "name": "trivet_stone",
+      "from": [3, 0, 3],
+      "to": [13, 0.5, 13],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#stone" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#stone" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#stone" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#stone" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#stone" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#stone" }
+      }
+    },
+    {
+      "name": "trivet_plate",
+      "from": [3.4, 0.5, 3.4],
+      "to": [12.6, 1, 12.6],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#wood_dark" }
+      }
+    },
+    {
+      "name": "pot_floor",
+      "from": [2, 1, 2],
+      "to": [14, 2, 14],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#empty" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_wall_north",
+      "from": [2, 2, 2],
+      "to": [14, 8, 3.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_wall_south",
+      "from": [2, 2, 12.5],
+      "to": [14, 8, 14],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_wall_west",
+      "from": [2, 2, 3.5],
+      "to": [3.5, 8, 12.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_wall_east",
+      "from": [12.5, 2, 3.5],
+      "to": [14, 8, 12.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_rim_north",
+      "from": [1.7, 7.6, 1.7],
+      "to": [14.3, 8.4, 3.45],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_rim_south",
+      "from": [1.7, 7.6, 12.55],
+      "to": [14.3, 8.4, 14.3],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_rim_west",
+      "from": [1.7, 7.6, 3.45],
+      "to": [3.45, 8.4, 12.55],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "pot_rim_east",
+      "from": [12.55, 7.6, 3.45],
+      "to": [14.3, 8.4, 12.55],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "handle_west",
+      "from": [0, 5, 6],
+      "to": [2, 7, 10],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "handle_east",
+      "from": [14, 5, 6],
+      "to": [16, 7, 10],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pot_side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pot_side" }
+      }
+    },
+    {
+      "name": "soup_surface",
+      "from": [3.6, 5.8, 3.6],
+      "to": [12.4, 6.2, 12.4],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#top" }
+      }
+    },
+    {
+      "name": "ladle_bowl",
+      "from": [10.9, 5.6, 9.8],
+      "to": [12.35, 6.6, 11.25],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [11.85, 5.6, 10.55] },
+      "faces": {
+        "north": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "east": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "south": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "west": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "up": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "down": { "uv": [4, 4, 8, 8], "texture": "#wood" }
+      }
+    },
+    {
+      "name": "ladle_handle",
+      "from": [11.4, 5.6, 10.1],
+      "to": [12.3, 14.2, 11],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [11.85, 5.6, 10.55] },
+      "faces": {
+        "north": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "east": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "south": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "west": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "up": { "uv": [4, 4, 8, 8], "texture": "#wood" },
+        "down": { "uv": [4, 4, 8, 8], "texture": "#wood" }
+      }
+    }
+  ]
+}

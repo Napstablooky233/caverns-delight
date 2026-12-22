@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "cavernsdelight:item/amethyst_knife"
+  }
+}

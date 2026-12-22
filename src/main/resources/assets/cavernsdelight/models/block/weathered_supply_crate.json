@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cavernsdelight:block/weathered_supply_crate"
+  }
+}

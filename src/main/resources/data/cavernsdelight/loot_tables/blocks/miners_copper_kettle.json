@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "cavernsdelight:blocks/miners_copper_kettle",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cavernsdelight:miners_copper_kettle"
+        }
+      ]
+    }
+  ]
+}

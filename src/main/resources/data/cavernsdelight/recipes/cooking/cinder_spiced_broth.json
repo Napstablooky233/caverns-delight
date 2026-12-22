@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.5,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "cavernsdelight:pickled_cave_carrots"
+    },
+    {
+      "item": "cavernsdelight:salt_cured_cod"
+    }
+  ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "cavernsdelight:cinder_spiced_broth"
+  }
+}

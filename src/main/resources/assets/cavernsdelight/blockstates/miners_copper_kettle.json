@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "cavernsdelight:block/miners_copper_kettle",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "cavernsdelight:block/miners_copper_kettle"
+    },
+    "facing=south": {
+      "model": "cavernsdelight:block/miners_copper_kettle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsdelight:block/miners_copper_kettle",
+      "y": 270
+    }
+  }
+}

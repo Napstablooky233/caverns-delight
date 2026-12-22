@@ -1,0 +1,31 @@
+{
+  "parent": "cavernsdelight:main/find_cave_kitchen",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:miners_hotpot_feast"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.place_miners_hotpot.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.place_miners_hotpot.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "placed_hotpot": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "cavernsdelight:miners_hotpot_feast"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed_hotpot"
+    ]
+  ]
+}

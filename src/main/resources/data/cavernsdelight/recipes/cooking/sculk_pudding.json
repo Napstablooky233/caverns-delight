@@ -1,0 +1,31 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "misc",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:sculk_cheese"
+    },
+    [
+      {
+        "tag": "forge:milk"
+      },
+      {
+        "item": "minecraft:milk_bucket"
+      }
+    ],
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "result": {
+    "item": "cavernsdelight:sculk_pudding"
+  }
+}

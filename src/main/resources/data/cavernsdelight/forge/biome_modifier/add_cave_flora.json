@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "cavernsdelight:cave_garlic_patch",
+    "cavernsdelight:amber_cap_patch",
+    "cavernsdelight:cave_wasabi_patch"
+  ],
+  "step": "vegetal_decoration"
+}

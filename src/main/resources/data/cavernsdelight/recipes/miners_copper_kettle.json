@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "C C",
+    "CCC"
+  ],
+  "result": {
+    "item": "cavernsdelight:miners_copper_kettle"
+  }
+}

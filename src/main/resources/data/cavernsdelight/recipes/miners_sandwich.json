@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    [
+      {
+        "tag": "forge:cooked_beef"
+      },
+      {
+        "tag": "forge:cooked_pork"
+      }
+    ],
+    {
+      "item": "cavernsdelight:sculk_cheese"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    }
+  ],
+  "result": {
+    "item": "cavernsdelight:miners_sandwich"
+  }
+}

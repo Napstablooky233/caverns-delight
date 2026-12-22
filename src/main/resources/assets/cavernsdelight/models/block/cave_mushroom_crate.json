@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "cavernsdelight:block/crate_bottom",
+    "top": "cavernsdelight:block/cave_mushroom_crate_top",
+    "side": "cavernsdelight:block/cave_mushroom_crate_side"
+  }
+}

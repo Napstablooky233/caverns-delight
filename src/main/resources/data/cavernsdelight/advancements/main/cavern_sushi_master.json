@@ -1,0 +1,37 @@
+{
+  "parent": "cavernsdelight:main/subterranean_forager",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:cavern_sushi_platter"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.cavern_sushi_master.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.cavern_sushi_master.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cavern_sushi_platter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:cavern_sushi_platter"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cavern_sushi_platter"
+    ]
+  ]
+}

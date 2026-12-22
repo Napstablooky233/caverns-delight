@@ -1,0 +1,63 @@
+{
+  "parent": "cavernsdelight:main/root",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:lichen_paste"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.cave_foraging.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.cave_foraging.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "berries": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:sliced_glow_berries"
+            ]
+          }
+        ]
+      }
+    },
+    "lichen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:lichen_paste"
+            ]
+          }
+        ]
+      }
+    },
+    "sculk": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:sculk_cheese"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "berries",
+      "lichen",
+      "sculk"
+    ]
+  ]
+}

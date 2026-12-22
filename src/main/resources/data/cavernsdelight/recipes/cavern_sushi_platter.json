@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "cavernsdelight:cured_cod_nigiri"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_nigiri"
+    },
+    {
+      "item": "cavernsdelight:sculk_cheese_gunkan"
+    },
+    {
+      "item": "cavernsdelight:lichen_moss_roll_slice"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    }
+  ],
+  "result": {
+    "item": "cavernsdelight:cavern_sushi_platter"
+  }
+}

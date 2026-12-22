@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:crimson_fungus"
+    },
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    }
+  ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "cavernsdelight:crimson_fungus_hotpot"
+  }
+}

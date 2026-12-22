@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "cavernsdelight:block/hanging_cave_garlic_braid",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "cavernsdelight:block/hanging_cave_garlic_braid"
+    },
+    "facing=south": {
+      "model": "cavernsdelight:block/hanging_cave_garlic_braid",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsdelight:block/hanging_cave_garlic_braid",
+      "y": 270
+    }
+  }
+}

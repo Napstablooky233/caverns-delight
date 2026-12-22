@@ -1,0 +1,16 @@
+{
+  "type": "cavernsdelight:cave_front",
+  "biomes": "#minecraft:is_overworld",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "templates": [
+    "cavernsdelight:miners_cave_kitchen_camp",
+    "cavernsdelight:miners_cave_kitchen_deepslate",
+    "cavernsdelight:miners_cave_kitchen_outpost",
+    "cavernsdelight:miners_cave_kitchen_hearth",
+    "cavernsdelight:miners_cave_kitchen_sushi_stall"
+  ],
+  "min_y": -44,
+  "max_y": 36
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "cavernsdelight:main/craft_amethyst_knife",
+  "display": {
+    "icon": {
+      "item": "cavernsdelight:echo_knife"
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.craft_echo_knife.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.craft_echo_knife.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_echo_knife": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:echo_knife"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_echo_knife"
+    ]
+  ]
+}
