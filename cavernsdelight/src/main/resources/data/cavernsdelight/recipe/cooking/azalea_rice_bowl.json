@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:flowering_azalea"
+    },
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:azalea_rice_bowl",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "farmersdelight:cooked_rice"
+    },
+    "W": {
+      "item": "cavernsdelight:pickled_cave_carrots"
+    },
+    "L": {
+      "item": "minecraft:glow_lichen"
+    }
+  },
+  "pattern": [
+    "RWR",
+    "LLL"
+  ],
+  "result": {
+    "id": "cavernsdelight:lichen_moss_roll",
+    "count": 1
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "parent": "cavernsdelight:main/cave_foraging",
+  "display": {
+    "icon": {
+      "id": "cavernsdelight:echo_fondue",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.deep_dark_gourmet.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.deep_dark_gourmet.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "echo_fondue": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:echo_fondue"
+          ]
+        }
+      }
+    },
+    "deep_dark_risotto": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:deep_dark_risotto"
+          ]
+        }
+      }
+    },
+    "echo_chowder": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:echo_chowder"
+          ]
+        }
+      }
+    },
+    "sculk_velvet_cake_slice": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:sculk_velvet_cake_slice"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "echo_fondue"
+    ],
+    [
+      "deep_dark_risotto"
+    ],
+    [
+      "echo_chowder"
+    ],
+    [
+      "sculk_velvet_cake_slice"
+    ]
+  ]
+}

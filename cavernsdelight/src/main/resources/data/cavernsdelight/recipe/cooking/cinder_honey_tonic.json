@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "recipe_book_tab": "drinks",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    }
+  ],
+  "container": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:cinder_honey_tonic",
+    "count": 1
+  }
+}

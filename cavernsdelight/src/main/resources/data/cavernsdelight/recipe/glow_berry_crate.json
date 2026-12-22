@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ggg",
+    "ggg",
+    "ggg"
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:glow_berries"
+    }
+  },
+  "result": {
+    "id": "cavernsdelight:glow_berry_crate",
+    "count": 1
+  }
+}

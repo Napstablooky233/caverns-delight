@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 240,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "cavernsdelight:sculk_cheese"
+    },
+    {
+      "tag": "c:drinks/milk"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:echo_fondue",
+    "count": 1
+  }
+}

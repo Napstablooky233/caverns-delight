@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:glow_ink_sac"
+    },
+    {
+      "tag": "c:foods/raw_fish"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:glow_squid_calamari",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "cavernsdelight:amethyst_rock_candy"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    [
+      {
+        "tag": "c:foods/cooked_beef"
+      },
+      {
+        "tag": "c:foods/cooked_pork"
+      }
+    ]
+  ],
+  "result": {
+    "id": "cavernsdelight:geode_skewer",
+    "count": 1
+  }
+}

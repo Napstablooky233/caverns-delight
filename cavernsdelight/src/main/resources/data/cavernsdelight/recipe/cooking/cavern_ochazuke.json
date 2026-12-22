@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "farmersdelight:cooked_rice"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    },
+    {
+      "item": "cavernsdelight:salt_cured_cod"
+    },
+    {
+      "item": "cavernsdelight:cave_herb_tea"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:cavern_ochazuke",
+    "count": 1
+  }
+}

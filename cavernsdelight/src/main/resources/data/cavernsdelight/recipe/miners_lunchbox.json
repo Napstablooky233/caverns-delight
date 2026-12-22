@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    [
+      {
+        "tag": "c:foods/cooked_beef"
+      },
+      {
+        "tag": "c:foods/cooked_pork"
+      }
+    ],
+    {
+      "item": "cavernsdelight:roasted_cave_mushrooms"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    }
+  ],
+  "result": {
+    "id": "cavernsdelight:miners_lunchbox",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": {
+      "item": "minecraft:oak_planks"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "PNP",
+    "PPP"
+  ],
+  "result": {
+    "id": "cavernsdelight:weathered_supply_crate",
+    "count": 1
+  }
+}

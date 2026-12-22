@@ -1,0 +1,15 @@
+{
+  "values": [
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:cobblestone",
+    "minecraft:cobbled_deepslate",
+    "minecraft:moss_block",
+    "minecraft:clay",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "minecraft:farmland",
+    "minecraft:mud"
+  ]
+}

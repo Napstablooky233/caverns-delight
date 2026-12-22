@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:cod"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    }
+  ],
+  "result": {
+    "id": "cavernsdelight:salt_cured_cod",
+    "count": 2
+  }
+}

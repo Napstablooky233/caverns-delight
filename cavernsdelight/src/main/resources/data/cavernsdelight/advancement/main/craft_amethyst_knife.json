@@ -1,0 +1,38 @@
+{
+  "parent": "cavernsdelight:main/root",
+  "display": {
+    "icon": {
+      "id": "cavernsdelight:amethyst_knife",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.craft_amethyst_knife.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.craft_amethyst_knife.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_amethyst_knife": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsdelight:amethyst_knife"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_amethyst_knife"
+    ]
+  ]
+}

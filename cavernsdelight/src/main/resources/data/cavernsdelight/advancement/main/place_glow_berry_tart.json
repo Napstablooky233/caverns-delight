@@ -1,0 +1,37 @@
+{
+  "parent": "cavernsdelight:main/cave_foraging",
+  "display": {
+    "icon": {
+      "id": "cavernsdelight:glow_berry_tart",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.place_glow_berry_tart.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.place_glow_berry_tart.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "placed_tart": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "cavernsdelight:glow_berry_tart"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed_tart"
+    ]
+  ]
+}

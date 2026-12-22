@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="cavernsdelight"
+version="2.6.0+1.21.1-neoforge"
+displayName="Cavern's Delight"
+logoFile="cavernsdelight_logo.png"
+authors="Napstablooky233 with Gemini&Deepseek"
+description='''Cozy underground and cave culinary expansion for Farmer's Delight.'''
+
+[[dependencies.cavernsdelight]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.219,21.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsdelight]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsdelight]]
+modId="farmersdelight"
+type="required"
+versionRange="[1.3.4,2)"
+ordering="AFTER"
+side="BOTH"

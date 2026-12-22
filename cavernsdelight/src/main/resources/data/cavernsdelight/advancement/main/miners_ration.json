@@ -1,0 +1,36 @@
+{
+  "parent": "cavernsdelight:main/cave_foraging",
+  "display": {
+    "icon": {
+      "id": "cavernsdelight:miners_lunchbox",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsdelight.miners_ration.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsdelight.miners_ration.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ate_lunchbox": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "cavernsdelight:miners_lunchbox"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ate_lunchbox"
+    ]
+  ]
+}

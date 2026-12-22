@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "recipe_book_tab": "drinks",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "minecraft:spore_blossom"
+    },
+    {
+      "item": "cavernsdelight:amethyst_rock_candy"
+    },
+    {
+      "item": "minecraft:ice"
+    }
+  ],
+  "container": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "result": {
+    "id": "cavernsdelight:amber_spore_iced_tea",
+    "count": 1
+  }
+}

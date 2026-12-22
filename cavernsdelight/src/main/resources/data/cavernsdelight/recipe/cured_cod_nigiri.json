@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cavernsdelight:salt_cured_cod"
+    },
+    {
+      "item": "cavernsdelight:salt_cured_cod"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "cavernsdelight:cured_cod_nigiri",
+    "count": 2
+  }
+}
