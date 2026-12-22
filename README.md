@@ -1,5 +1,20 @@
 # Cavern's Delight · 洞穴乐事
 
+## 版本下载 / Downloads
+
+按游戏版本选一行，进入发布页下载 **Assets** 里的 `.jar`。洞穴乐事只需要农夫乐事。想加入酒馆、酿酒和奶酪，可选装同一行的洞穴豪饮及饮酒作乐。
+
+Choose one row and download the JARs under **Assets**. Cavern’s Delight requires Farmer’s Delight. Cavern’s Brewin’ requires all three other mods in the same row.
+
+| Minecraft | Loader | Java | Farmer’s Delight | Brewin’ And Chewin’ | Cavern’s Delight | Cavern’s Brewin’ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.21.1 | NeoForge 21.1.268 | 21 | 1.3.4 | 4.5.0 | [洞穴乐事 2.6.0](https://github.com/Napstablooky233/caverns-delight/releases/tag/v2.6.0-mc1.21.1-neoforge) | [洞穴豪饮 1.4.0](https://github.com/Napstablooky233/caverns-brewin/releases/tag/v1.4.0-mc1.21.1-neoforge) |
+| 1.20.1 | Forge 47.x | 17 | 1.20.1-1.3.4 | 1.20.1-3.2.1 | [洞穴乐事 2.6.0](https://github.com/Napstablooky233/caverns-delight/releases/tag/v2.6.0) | [洞穴豪饮 1.4.0](https://github.com/Napstablooky233/caverns-brewin/releases/tag/v1.4.0) |
+| 1.19.2 | Forge 43.5.0 | 17 | 1.19.2-1.2.4 | 1.19-2.0 | [洞穴乐事 2.6.0](https://github.com/Napstablooky233/caverns-delight/releases/tag/v2.6.0-mc1.19.2-forge) | [洞穴豪饮 1.4.0](https://github.com/Napstablooky233/caverns-brewin/releases/tag/v1.4.0-mc1.19.2-forge) |
+
+> `main` 和下方开发说明对应 1.20.1。其他版本的源码和编译说明请查看对应发布标签。<br>
+> The `main` branch and the instructions below target 1.20.1. For other versions, use the source and build instructions at the matching release tag.
+
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A)](https://www.minecraft.net/)
 [![Forge](https://img.shields.io/badge/Forge-47.x-E04E14)](https://files.minecraftforge.net/)
 [![Version](https://img.shields.io/badge/version-2.6.0-7A5C9E)](changelog.txt)
