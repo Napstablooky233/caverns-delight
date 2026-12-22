@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "cavernsdelight:lush_cave_kitchen",
+      "weight": 3
+    },
+    {
+      "structure": "cavernsdelight:dripstone_cave_kitchen",
+      "weight": 3
+    },
+    {
+      "structure": "cavernsdelight:miners_cave_kitchen",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 8,
+    "salt": 94726183,
+    "exclusion_zone": {
+      "other_set": "minecraft:ancient_cities",
+      "chunk_count": 6
+    }
+  }
+}

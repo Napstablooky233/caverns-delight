@@ -1,0 +1,321 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "particle": "cavernsdelight:block/decor_oak_wood",
+    "wood": "cavernsdelight:block/decor_oak_wood",
+    "j1": "cavernsdelight:block/spice_jar_amber",
+    "j2": "cavernsdelight:block/spice_jar_wasabi",
+    "j3": "cavernsdelight:block/spice_jar_cinder",
+    "j4": "cavernsdelight:block/spice_jar_glow"
+  },
+  "elements": [
+    {
+      "from": [
+        1.5,
+        0,
+        4.5
+      ],
+      "to": [
+        14.5,
+        1.5,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        1.5,
+        4.5
+      ],
+      "to": [
+        2.5,
+        8.5,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        1.5,
+        4.5
+      ],
+      "to": [
+        14.5,
+        8.5,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        1.5,
+        4.5
+      ],
+      "to": [
+        13.5,
+        7.5,
+        5.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        3.0,
+        10.8
+      ],
+      "to": [
+        13.5,
+        4.0,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2.8,
+        1.5,
+        6.2
+      ],
+      "to": [
+        5.2,
+        6.2,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#j1"
+        },
+        "south": {
+          "texture": "#j1"
+        },
+        "east": {
+          "texture": "#j1"
+        },
+        "west": {
+          "texture": "#j1"
+        },
+        "up": {
+          "texture": "#j1"
+        },
+        "down": {
+          "texture": "#j1"
+        }
+      }
+    },
+    {
+      "from": [
+        5.6,
+        1.5,
+        6.2
+      ],
+      "to": [
+        8.0,
+        6.8,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#j2"
+        },
+        "south": {
+          "texture": "#j2"
+        },
+        "east": {
+          "texture": "#j2"
+        },
+        "west": {
+          "texture": "#j2"
+        },
+        "up": {
+          "texture": "#j2"
+        },
+        "down": {
+          "texture": "#j2"
+        }
+      }
+    },
+    {
+      "from": [
+        8.4,
+        1.5,
+        6.2
+      ],
+      "to": [
+        10.8,
+        6.0,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#j3"
+        },
+        "south": {
+          "texture": "#j3"
+        },
+        "east": {
+          "texture": "#j3"
+        },
+        "west": {
+          "texture": "#j3"
+        },
+        "up": {
+          "texture": "#j3"
+        },
+        "down": {
+          "texture": "#j3"
+        }
+      }
+    },
+    {
+      "from": [
+        11.0,
+        1.5,
+        6.2
+      ],
+      "to": [
+        13.2,
+        6.6,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#j4"
+        },
+        "south": {
+          "texture": "#j4"
+        },
+        "east": {
+          "texture": "#j4"
+        },
+        "west": {
+          "texture": "#j4"
+        },
+        "up": {
+          "texture": "#j4"
+        },
+        "down": {
+          "texture": "#j4"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

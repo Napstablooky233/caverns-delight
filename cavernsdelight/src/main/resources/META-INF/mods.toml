@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[43,44)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="cavernsdelight"
+version="2.6.0+1.19.2-forge"
+displayName="Cavern's Delight"
+logoFile="cavernsdelight_logo.png"
+authors="Napstablooky233 with Gemini&Deepseek"
+description='''Cozy underground and cave culinary expansion for Farmer's Delight.'''
+
+[[dependencies.cavernsdelight]]
+modId="forge"
+mandatory=true
+versionRange="[43.5.0,44)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsdelight]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.19.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsdelight]]
+modId="farmersdelight"
+mandatory=true
+versionRange="[1.19.2-1.2.4,1.20)"
+ordering="AFTER"
+side="BOTH"

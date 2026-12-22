@@ -1,0 +1,287 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "particle": "cavernsdelight:block/cave_garlic_bulb",
+    "cord": "cavernsdelight:block/garlic_braid_cord",
+    "bulb": "cavernsdelight:block/cave_garlic_bulb",
+    "shoot": "cavernsdelight:block/cave_garlic_shoot"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        4.0,
+        7.2
+      ],
+      "to": [
+        8.8,
+        16.0,
+        8.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cord"
+        },
+        "south": {
+          "texture": "#cord"
+        },
+        "east": {
+          "texture": "#cord"
+        },
+        "west": {
+          "texture": "#cord"
+        },
+        "up": {
+          "texture": "#cord"
+        },
+        "down": {
+          "texture": "#cord"
+        }
+      }
+    },
+    {
+      "from": [
+        4.8,
+        11.0,
+        6.2
+      ],
+      "to": [
+        7.8,
+        13.8,
+        9.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        8.2,
+        9.5,
+        6.8
+      ],
+      "to": [
+        11.2,
+        12.3,
+        9.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        5.0,
+        7.5,
+        6.8
+      ],
+      "to": [
+        8.0,
+        10.3,
+        9.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        8.0,
+        6.0,
+        6.2
+      ],
+      "to": [
+        11.0,
+        8.8,
+        9.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        5.4,
+        3.8,
+        6.4
+      ],
+      "to": [
+        8.6,
+        6.6,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        2.4,
+        6.6
+      ],
+      "to": [
+        10.4,
+        5.0,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bulb"
+        },
+        "south": {
+          "texture": "#bulb"
+        },
+        "east": {
+          "texture": "#bulb"
+        },
+        "west": {
+          "texture": "#bulb"
+        },
+        "up": {
+          "texture": "#bulb"
+        },
+        "down": {
+          "texture": "#bulb"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        13.5,
+        7.0
+      ],
+      "to": [
+        9.5,
+        15.5,
+        9.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shoot"
+        },
+        "south": {
+          "texture": "#shoot"
+        },
+        "east": {
+          "texture": "#shoot"
+        },
+        "west": {
+          "texture": "#shoot"
+        },
+        "up": {
+          "texture": "#shoot"
+        },
+        "down": {
+          "texture": "#shoot"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block",
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        -1,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    }
+  }
+}
