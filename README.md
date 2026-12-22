@@ -1,4 +1,8 @@
-# Cavern's Delight · 洞穴乐事
+<p align="center">
+  <img src="src/main/resources/cavernsdelight_logo.png" width="192" alt="Cavern's Delight · 洞穴乐事 Logo">
+</p>
+
+<h1 align="center">Cavern's Delight · 洞穴乐事</h1>
 
 ## 版本下载 / Downloads
 
